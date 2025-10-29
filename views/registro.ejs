@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+</head>
+<body>
+    <form action="/registro/enviar" method="post">
+        <input type="text" name="identificacion" id="idusr" placeholder="identificacion">
+        <input type="text" name="nombre" id="nomusr" placeholder="Nombre">
+        <input type="email" name="mail" id="mailusr" placeholder="Correo Electronico">
+        <input type="date" name="fechanacimiento" placeholder="Fecha de Nacimiento">
+        <input type="password" name="password" id="passurs" placeholder="Contraseña">
+        <select name="rolusuario" id="rolusuario">
+            <option>Administrador</option>
+            <option>Gerente</option>
+            <option>Empleado</option>
+        </select>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
